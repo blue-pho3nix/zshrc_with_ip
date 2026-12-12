@@ -61,7 +61,7 @@ cat ~/.zshrc
 Current commands are:
 - ls
 - cat
-- neofetch
+- fastfetch
 - find
 - ranger
 - ps 
@@ -82,7 +82,7 @@ Install these if you want
 - ffuf
 
 ```bash
-sudo apt-get update && sudo apt-get install ranger neofetch metasploit-framework sqlmap gobuster ffuf -y
+sudo apt-get update && sudo apt-get install ranger fastfetch metasploit-framework sqlmap gobuster ffuf -y
 ```
 
 ![19](https://github.com/Pho3nix-Jacki3/zshrc-with-ip/assets/148140471/ec07c3d8-0ac5-46b5-beb5-9948b16f1ede)
