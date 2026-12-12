@@ -4,7 +4,7 @@ This is based on [ZephyFoxy's .zshrc file](https://github.com/purpl3f0xsecur1ty/
 
 ## Image of what it looks like :)
 
-![](https://github.com/user-attachments/assets/4bf7e402-17f2-4848-a622-f1f01c396cdb)
+![](https://github.com/user-attachments/assets/2e37f8c0-aa3a-4bf3-98b5-c7181d5c1ad6)
 
 
 ## Install Instructions
