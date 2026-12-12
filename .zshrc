@@ -83,54 +83,6 @@ if [ -n "$force_color_prompt" ]; then
     fi
 fi
 
-# Getting IP addresses to add to prompt
-IP0=$(ip -4 addr | grep -v 127.0.0.1 | grep -v secondary | grep ppp0 | grep -Po "inet \K[\d.]+") # Get VHL IP if connected
-IP1=$(ip -4 addr | grep -v 127.0.0.1 | grep -v secondary | grep eth0 | grep -Po "inet \K[\d.]+") # Get normal interface, may need to be changed
-IP2=$(ip -4 addr | grep -v 127.0.0.1 | grep -v secondary | grep tun0 | grep -Po "inet \K[\d.]+") # Get VPN IP if connected
-IP3=$(ip -4 addr | grep -v 127.0.0.1 | grep -v secondary | grep wlan0 | grep -Po "inet \K[\d.]+") # Get Wireless IP if connected
-
-# Create prompts based on which interfaces are found
-
-
-if [ $IP0 ]; then
-        VHL="%F{cyan}─(%B%F{green} $IP0%b%F{cyan})"
-else
-        VHL=""
-fi
-
-if [ $IP1 ]; then
-        LOCAL="%F{cyan}─(%B%F{green} $IP1%b%F{cyan})"
-else
-        LOCAL=""
-fi
-
-if [ $IP2 ]; then
-        VPN="%F{cyan}─(%B%F{green} $IP2%b%F{cyan})"
-else
-        VPN=""
-fi
-
-if [ $IP3 ]; then
-        WIFI="%F{cyan}─(%B%F{red}直$IP3%b%F{cyan})"
-else
-        WIFI=""
-fi
-
-
-DIR=$'%b%F{blue}%(6~.%-1~/…/%4~.%5~)%b%F{cyan}'
-
-if [ "$color_prompt" = yes ]; then
-
-	# Assemble the prompt in pieces for readability
-	LINE1=$'%F{cyan}┌──'%B%F{magenta}🐱$USERNAME%b@$(hostname)''$VHL$LOCAL$VPN$WIFI
-	LINE2=$'\n├──%b%F{blue} '$DIR''
-	LINE3=$'\n└─%B%F{green}$   %b%F{reset}%F{green}'
-
-	TIME=$'%t'
-
-    PROMPT=$LINE1$LINE2$LINE3
-    RPROMPT=$'%F{reset}'$TIME'%(?.. %? %F{red}%B⨯%b%F{reset})%(1j. %j %F{yellow}%B⚙%b%F{reset}.)'
-    
     # enable syntax-highlighting
     if [ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ] && [ "$color_prompt" = yes ]; then
         . /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
