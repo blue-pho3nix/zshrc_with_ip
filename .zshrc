@@ -1,10 +1,3 @@
-#####################################################################
-###                                                               ###
-### This config depends on NerdFonts to be used in your terminal, ###
-### else the glyphs will not render correctly!!!                  ###
-###                                                               ###
-#####################################################################
-
 # ~/.zshrc file for zsh interactive shells.
 # see /usr/share/doc/zsh/examples/zshrc for examples
 
