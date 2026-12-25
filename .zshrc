@@ -207,7 +207,7 @@ else
 fi
 
 prompt_symbol='💀'   
-        PROMPT=$'%F{blue}┌──${debian_chroot:+($debian_chroot)─}${VIRTUAL_ENV:+($(basename $VIRTUAL_ENV))─}(%B%F{magenta}%n'$prompt_symbol$'%m%b%F{blue})-'$VHL$VPN$WIFI'[%B%F{blue}%(6~.%-1~/…/%4~.%5~)%b%F{blue}]
+        PROMPT=$'%F{blue}┌──${debian_chroot:+($debian_chroot)─}${VIRTUAL_ENV:+($(basename $VIRTUAL_ENV))─}(%B%F{magenta}%n'$prompt_symbol$'%m%b%F{blue})-'$LOCAL$VHL$VPN$WIFI'[%B%F{blue}%(6~.%-1~/…/%4~.%5~)%b%F{blue}]
 └─%B%(#.%F{magenta}#.%F{magenta}$)%b%F{reset} '
 
 
